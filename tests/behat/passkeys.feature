@@ -36,6 +36,7 @@ Feature: Log in with a passkey instead of a password
     When I visit "/login/index.php"
     And I click on "Passkey" "link"
     Then I should see "Log in with a passkey"
+    And I should see "No passkey yet? Log in another way first"
     And "Use your passkey" "button" should exist
 
   Scenario: An admin removes the passkey of a lost phone
